@@ -6,8 +6,9 @@ IT student and aspiring software engineer focused on building practical web and 
 
 ### 🎓 Certifications
 * **CS50x: Introduction to Computer Science** — Harvard University (CS50)  
-  🔗 Certificate: `[[Add your CS50x certificate URL here](https://cs50.harvard.edu/certificates/1ea68157-7e88-4426-9e12-5489105ef1b6)]`
-![CS50x Certificate](cs50x-certificate.png)
+  🔗 [Verify Certificate](https://cs50.harvard.edu/certificates/1ea68157-7e88-4426-9e12-5489105ef1b6)
+
+<img src="CS50x.png" alt="CS50x Certificate" width="500" />
 ---
 
 ### 💻 Featured Projects
