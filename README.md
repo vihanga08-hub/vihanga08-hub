@@ -22,7 +22,7 @@ IT student and aspiring software engineer focused on building practical web and 
 
 ### 💻 Featured Projects
 
-* **StudyPath Germany** — An independent, AI-assisted university application planner designed to help Sri Lankan students explore German bachelor's programmes. Includes a smart programme finder, illustrative German grade calculator, application deadline reminders, an interactive university map, study-cost estimates and progress tracking.
+* **StudyPath Germany** — An independent, german university application planner designed to help Sri Lankan students explore German bachelor's programmes. Includes a smart programme finder, illustrative German grade calculator, application deadline reminders, an interactive university map, study-cost estimates and progress tracking.
   * **Technologies:** HTML, CSS, JavaScript, TypeScript, Cloudflare Workers, D1 (SQLite), Git and GitHub. The public demo runs entirely in the browser.
   * [Live demo](https://vihanga08-hub.github.io/StudyPath-Germany-Demo/) · [Public demo source](https://github.com/vihanga08-hub/StudyPath-Germany-Demo)
 
