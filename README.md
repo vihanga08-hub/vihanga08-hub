@@ -12,7 +12,11 @@ IT student and aspiring software engineer focused on building practical web and 
 
 - **AI in Society: AI and Democracy** — Una Europa Joint MOOC
   - Module completion certificate · December 2026 (University of Helsinki and partner institutions)
-  - Certificate available privately on request.
+  - Full certificate available privately on request.
+
+<img src="certificates/AI-in-Society-AI-and-Democracy-preview.webp" alt="AI in Society: AI and Democracy — privacy-redacted certificate preview" width="500" />
+
+*Privacy-redacted preview; the original certificate is retained privately.*
 
 ---
 
