@@ -9,6 +9,11 @@ IT student and aspiring software engineer focused on building practical web and 
   🔗 [Verify Certificate](https://cs50.harvard.edu/certificates/1ea68157-7e88-4426-9e12-5489105ef1b6)
 
 <img src="CS50x.png" alt="CS50x Certificate" width="500" />
+
+- **AI in Society: AI and Democracy** — Una Europa Joint MOOC
+  - Module completion certificate · December 2026 (University of Helsinki and partner institutions)
+  - Certificate available privately on request.
+
 ---
 
 ### 💻 Featured Projects
